@@ -1,0 +1,28 @@
+body {
+    background-color: black;
+}
+
+.op-btn {
+    justify-content: center;
+    align-items: center;
+    margin: 10px;
+    padding: 10px;
+}
+
+#resultText {
+    font-size: 200%;
+}
+
+main {
+    background: lightslategray;
+    max-width: 50%;
+    justify-content: center;
+    align-items: center;
+    margin: 10px;
+    padding: 10px;
+    display: grid;
+    gap: 10px;
+    border: 2px solid black;
+    border-radius: 10px;
+    min-height: 90vh;
+}
